@@ -1,6 +1,6 @@
 {
   "name": "bildy-ai",
-  "description": "The Bildy plugin for Claude: make AI images and videos on your Bildy account.",
+  "description": "The Bildy plugin for Claude: product photos and short video ads on your Bildy account.",
   "owner": {
     "name": "Fundation GmbH",
     "url": "https://bildy.ai"
@@ -9,7 +9,7 @@
     {
       "name": "bildy",
       "source": "./",
-      "description": "Make and edit AI images and short videos with Bildy from a conversation. Pick a model, see its credit price, generate, and get a download link when the job is done."
+      "description": "Product photos and short video ads for online shops and marketing teams, made with Claude on your Bildy account. See the credit price before anything runs."
     }
   ]
 }

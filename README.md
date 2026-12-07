@@ -2,18 +2,18 @@
 
 # Bildy for Claude
 
-Bildy is an AI image and video app at [bildy.ai](https://bildy.ai). With this plugin you ask Claude for a picture or a short clip, and Claude makes it on your Bildy account. Claude shows you the models and what each one costs in credits before it spends anything. When a job is done you get the image in the chat or a download link to the video.
+Bildy at [bildy.ai](https://bildy.ai) is a production tool for online shops and marketing teams. With this plugin you ask Claude for product photos and short video ads, and Claude makes them on your Bildy account. From one packshot Claude can make product shots on a white background and lifestyle scenes in any aspect ratio. For ads, Claude animates a product photo into a clip for TikTok, Reels or Shorts and cuts several clips into one ad with music. Claude shows you the models and what each job costs in credits before it spends anything.
 
 You need a Bildy account. A new account gets 90 free credits a day for its first 3 days, and you can buy more on the [credits page](https://bildy.ai/credits).
 
 ## What you can ask Claude to make with Bildy
 
-- "Make a square product photo of a blue ceramic mug on a warm studio background."
-- "Here's a photo of my living room. Show it with a green sofa and oak floors."
-- "Which video models can make a five-second clip, and what does each cost?"
-- "Turn this picture into a 5-second clip where the camera slowly pushes in."
-- "Make a 20-second video about a paper boat floating down a sunlit stream, with a few cuts."
-- "Trim this clip to the first 4 seconds and put this song under it."
+- "Make a square product photo of a blue ceramic mug on a warm studio background for my shop."
+- "Here's my packshot. Put the bottle on a marble bathroom shelf in morning light, 4:5 for Instagram."
+- "Which video models can make a five-second vertical ad, and what does each cost?"
+- "Animate this product photo into a 5-second 9:16 clip with a slow push-in for a Reels ad."
+- "Make a 15-second ad for this sneaker with three cuts and put this track under it."
+- "Trim this clip to the first 4 seconds."
 - "How many Bildy credits do I have left?"
 
 ## How to install the plugin
@@ -30,7 +30,7 @@ The plugin connects Claude to the Bildy MCP server at `https://bildy.ai/mcp` and
 
 With the `bildy` skill, Claude checks the model list and your balance first, asks you before a paid job, follows each job until it finishes and shows you only what Bildy sent back.
 
-With the `bildy-video` skill, Claude makes videos with more than one shot. Claude writes a short plan with a price, then makes a character sheet, start frames and clips, and joins them into one video. Claude stops after each step so you can look at what it made before it spends more credits.
+With the `bildy-video` skill, Claude makes ads and videos with more than one shot. Claude writes a short plan with a price, then makes a character sheet, start frames and clips, and joins them into one video. Claude stops after each step so you can look at what it made before it spends more credits.
 
 ## How you sign in to Bildy from Claude
 
