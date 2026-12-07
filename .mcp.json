@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bildy": {
+      "type": "http",
+      "url": "https://bildy.ai/mcp"
+    }
+  }
+}

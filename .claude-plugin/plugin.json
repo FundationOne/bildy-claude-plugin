@@ -1,0 +1,22 @@
+{
+  "name": "bildy",
+  "displayName": "Bildy",
+  "version": "1.0.0",
+  "description": "Make and edit AI images and short videos with Bildy from a conversation. Pick a model, see its credit price, generate, and get a download link when the job is done.",
+  "author": {
+    "name": "Fundation GmbH",
+    "url": "https://bildy.ai"
+  },
+  "homepage": "https://bildy.ai/mcp-setup",
+  "privacyPolicyUrl": "https://bildy.ai/privacy-policy",
+  "repository": "https://github.com/FundationOne/bildy-claude-plugin",
+  "license": "MIT",
+  "icon": "./assets/bildy_logo.png",
+  "keywords": [
+    "image generation",
+    "video generation",
+    "ai video",
+    "image editing",
+    "storyboard"
+  ]
+}
